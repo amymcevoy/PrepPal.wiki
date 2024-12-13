@@ -20,8 +20,13 @@ This gives you the option to add a new meal or view the meal list
 * To view your added meal click meal list and this should appear, this page will also calculate the amount of calories used
 ![Screenshot 2024-12-13 130210.png](https://github.com/amymcevoy/PrepPal/blob/main/Wiki-images/Screenshot%202024-12-13%20130210.png)
 
-* Click delete to delete meal.
-* If edit is clicked this should appear, fill in ad press save to save changes
+* Click delete to delete meal, if delete is clicked and there is no meals present this will appear
+![Screenshot 2024-12-13 130926.png](https://github.com/amymcevoy/PrepPal/blob/main/Wiki-images/Screenshot%202024-12-13%20130926.png)
+* If edit is clicked this should appear, fill in and press save to save changes
 ![Screenshot 2024-12-13 130503.png](https://github.com/amymcevoy/PrepPal/blob/main/Wiki-images/Screenshot%202024-12-13%20130503.png)
+
+* Click back button on any page to return to the previous page
+
+
 
 
